@@ -6,9 +6,9 @@ import java.util.Scanner;
 
 public class Cellulare {
 
-    public double creditoDisponibile;
-    public int chiamateEffettuate;
-    public double tariffa;
+    private double creditoDisponibile;
+    private int chiamateEffettuate;
+    private double tariffa;
 
     public void display(){
     Scanner input = new Scanner(System.in);
@@ -33,7 +33,7 @@ public class Cellulare {
             int ricarica = input.nextInt();
             while (ricarica != 5 && ricarica != 10 && ricarica != 25) {
                 System.out.println("Ricaricare di un importo di 5, 10 o 25€");
-                ricarica = input.nextInt();
+                ricarica = input.nextInt(); input.nextLine();
             }
             System.out.println("Confermare si/no");
             String risposta =input.nextLine();
@@ -56,7 +56,7 @@ public class Cellulare {
         case 3:
             if (creditoDisponibile > 0 && tariffa > 0){
                 System.out.print("Inserisci il numero da chiamare");
-                int numero = input.nextInt();
+                String numero = input.nextLine();
                 System.out.print("Inserisci la durata della chiamata");
                 int durata = input.nextInt();
                 if (durata > creditoDisponibile / tariffa){
