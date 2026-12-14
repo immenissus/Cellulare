@@ -10,6 +10,12 @@ public class Cellulare {
     private int chiamateEffettuate;
     private double tariffa;
 
+    public Cellulare(double credito, int chiamate, double tariffa) {
+        this.creditoDisponibile = credito;
+        this.chiamateEffettuate = chiamate;
+        this.tariffa = tariffa;
+    }
+
     public void display(){
     Scanner input = new Scanner(System.in);
 
@@ -113,14 +119,5 @@ public class Cellulare {
 input.close();
 }
 
-        public static void main(String[] args)  {
-        Cellulare cliente = new Cellulare();
-
-        cliente.creditoDisponibile = 10;
-        cliente.chiamateEffettuate = 2;
-        cliente.tariffa = 0.14;
-
-        cliente.display();
-    }
 
 }
