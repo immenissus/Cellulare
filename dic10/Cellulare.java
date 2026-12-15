@@ -11,11 +11,16 @@ public class Cellulare {
     private int chiamateEffettuate;
     private double tariffa;
 
+    
+
     public Cellulare() {
     }
 
 
     public void display() {
+
+        boolean attivo = true;
+        while(attivo){
 
         System.out.println(
             "1 Refill\n" +
@@ -57,6 +62,7 @@ public class Cellulare {
 
             case 7:
                 spegni();
+                attivo = false;
                 break;
 
             default:
@@ -64,6 +70,7 @@ public class Cellulare {
                 break;
         }
     }
+}
     public void ricarica() {
 
         System.out.println("Ricaricare di un importo di 5, 10 o 25€");
@@ -161,7 +168,7 @@ public class Cellulare {
 
 
 
-    
+
     public void visualizzaChiamate() {
 
         System.out.println("Quantità di chiamate effettuate: " + chiamateEffettuate);
